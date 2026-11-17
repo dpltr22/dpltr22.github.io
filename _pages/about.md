@@ -32,6 +32,9 @@ I am further interested in
 News
 ======
 
+November 2026
+: - I will join an Online-Workshop organized by Lucy Kinski, and Clint Claessen for a Special Issue
+
 October 2026
 : - I will join the 1st NORPOL Workshop at the University of Bremen
 
