@@ -30,6 +30,6 @@ Paltra, Dylan, Bartolomeo Cappellina, Christopher Wratil, Simon Fernezelyi, and 
 
 Versteegen, Luca, Dylan Paltra, Christopher Wratil. (2024). The Consequences of Experiencing Political Representation: From Emotions to Actions.
 
-Schmidt, Felix, Dylan Paltra, Lena Masch, Marius Sältzer. (2024). Narcissistic Politicians Post More Self‑Promotional Images on Social Media.
+Schmidt, Felix, Dylan Paltra, Lena Masch, Marius Sältzer. (2024). [TITLE BLINDED FOR REVIEW].
 
 Paltra, Dylan, and Karsten Donnay. (2023). More Diverse Than They Think: Citizens’ (Mis)perceptions of Diversity in Their News Consumption.
